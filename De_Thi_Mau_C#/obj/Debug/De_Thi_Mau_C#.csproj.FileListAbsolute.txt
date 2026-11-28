@@ -1,0 +1,10 @@
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\De_Thi_Mau_C#.exe.config
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\De_Thi_Mau_C#.exe
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\De_Thi_Mau_C#.pdb
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C#.csproj.AssemblyReference.cache
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C_.frmMain.resources
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C_.Properties.Resources.resources
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C#.csproj.GenerateResource.cache
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C#.csproj.CoreCompileInputs.cache
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C#.exe
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C#.pdb
