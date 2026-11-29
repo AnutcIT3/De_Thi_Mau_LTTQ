@@ -3,23 +3,27 @@
   "WorkspaceRootPath": "E:\\C#Learning\\De_Thi_Mau_C#\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\frmcapnhatnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|E:\\C#Learning\\De_Thi_Mau_C#\\de_thi_mau_c#\\frmcapnhatnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\frmcapnhatnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|E:\\C#Learning\\De_Thi_Mau_C#\\de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|e:\\c#learning\\de_thi_mau_c#\\de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|E:\\C#Learning\\De_Thi_Mau_C#\\de_thi_mau_c#\\classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|E:\\C#Learning\\De_Thi_Mau_C#\\de_thi_mau_c#\\classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|E:\\C#Learning\\De_Thi_Mau_C#\\de_thi_mau_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D9F51C8E-4175-48BB-B8C3-5BBDEF5B68F5}|De_Thi_Mau_C#\\De_Thi_Mau_C#.csproj|solutionrelative:de_thi_mau_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -30,24 +34,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Function.cs",
-              "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Classes\\Function.cs",
-              "RelativeDocumentMoniker": "De_Thi_Mau_C#\\Classes\\Function.cs",
-              "ToolTip": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Classes\\Function.cs",
-              "RelativeToolTip": "De_Thi_Mau_C#\\Classes\\Function.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\frmMain.cs",
+              "RelativeDocumentMoniker": "De_Thi_Mau_C#\\frmMain.cs",
+              "ToolTip": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\frmMain.cs",
+              "RelativeToolTip": "De_Thi_Mau_C#\\frmMain.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAjwBYAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:15:34.749Z",
+              "WhenOpened": "2026-11-28T16:24:56.843Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "DataProcesser.cs",
               "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Classes\\DataProcesser.cs",
               "RelativeDocumentMoniker": "De_Thi_Mau_C#\\Classes\\DataProcesser.cs",
@@ -55,12 +59,11 @@
               "RelativeToolTip": "De_Thi_Mau_C#\\Classes\\DataProcesser.cs",
               "ViewState": "AgIAACoAAAAAAAAAAAAewDoAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:44:47.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T15:44:47.507Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Program.cs",
               "RelativeDocumentMoniker": "De_Thi_Mau_C#\\Program.cs",
@@ -68,12 +71,11 @@
               "RelativeToolTip": "De_Thi_Mau_C#\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:21:53.569Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T15:21:53.569Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "frmCapNhatNhanVien.cs [Design]",
               "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\frmCapNhatNhanVien.cs",
               "RelativeDocumentMoniker": "De_Thi_Mau_C#\\frmCapNhatNhanVien.cs",
@@ -85,7 +87,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "frmMain.cs [Design]",
               "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\frmMain.cs",
               "RelativeDocumentMoniker": "De_Thi_Mau_C#\\frmMain.cs",
@@ -94,6 +96,18 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T14:43:32.98Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Function.cs",
+              "DocumentMoniker": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Classes\\Function.cs",
+              "RelativeDocumentMoniker": "De_Thi_Mau_C#\\Classes\\Function.cs",
+              "ToolTip": "E:\\C#Learning\\De_Thi_Mau_C#\\De_Thi_Mau_C#\\Classes\\Function.cs",
+              "RelativeToolTip": "De_Thi_Mau_C#\\Classes\\Function.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T16:15:34.749Z"
             }
           ]
         }

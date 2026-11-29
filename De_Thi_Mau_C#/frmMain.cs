@@ -16,5 +16,11 @@ namespace De_Thi_Mau_C_
         {
             InitializeComponent();
         }
+
+        private void mnuNhanVien_Click(object sender, EventArgs e)
+        {
+            frmCapNhatNhanVien f = new frmCapNhatNhanVien();
+            f.ShowDialog();
+        }
     }
 }
