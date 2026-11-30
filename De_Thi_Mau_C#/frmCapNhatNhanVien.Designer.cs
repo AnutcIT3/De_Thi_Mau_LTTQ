@@ -78,6 +78,7 @@
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Nhập thông tin";
+            this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
             // cboPhongBan
             // 
@@ -142,6 +143,7 @@
             this.picAnh.Location = new System.Drawing.Point(545, 21);
             this.picAnh.Name = "picAnh";
             this.picAnh.Size = new System.Drawing.Size(166, 162);
+            this.picAnh.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.picAnh.TabIndex = 14;
             this.picAnh.TabStop = false;
             // 
@@ -203,10 +205,11 @@
             // 
             this.btnAnh.Location = new System.Drawing.Point(425, 40);
             this.btnAnh.Name = "btnAnh";
-            this.btnAnh.Size = new System.Drawing.Size(75, 23);
+            this.btnAnh.Size = new System.Drawing.Size(75, 40);
             this.btnAnh.TabIndex = 7;
             this.btnAnh.Text = "Ảnh";
             this.btnAnh.UseVisualStyleBackColor = true;
+            this.btnAnh.Click += new System.EventHandler(this.btnAnh_Click);
             // 
             // dgvNhanVien
             // 
@@ -238,6 +241,7 @@
             this.btnThem.TabIndex = 3;
             this.btnThem.Text = "Thêm";
             this.btnThem.UseVisualStyleBackColor = true;
+            this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
             // btnSua
             // 
