@@ -85,3 +85,4 @@ E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\tr\Microsoft.Data.SqlClient.
 E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
 E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
 E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_M.A0BEEC77.Up2Date
+E:\C#Learning\De_Thi_Mau_C#\De_Thi_Mau_C#\obj\Debug\De_Thi_Mau_C_.frmCapNhatNhanVien.resources
